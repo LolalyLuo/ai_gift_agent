@@ -1,0 +1,148 @@
+{
+  "assets": {
+    "98358030": {
+      "id": "98358030",
+      "type": "image",
+      "src": "mockups/stage1_onboarding_voice.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a polished mobile app UI mockup for a gift recommendation app called \"Gift Agent\". Stage 1: onboarding and key info capture. Show an iPhone-style screen in portrait. Top header: \"Find the perfect gift\". Main section has large voice input button with waveform animation and text \"Tap to speak\". Below it, form chips and fields: \"Who is this for?\" with options Mom, Dad, Husband, Wife, Friend, Child; \"Occasion\" with Birthday, Mother's Day, Anniversary, Graduation; \"Budget\" slider; optional fields \"Interests\" and \"Favorite color\". Include a prominent CTA button: \"Start gift matching\". Visual style: modern, warm, trustworthy ecommerce UX, soft gradients, clean typography, rounded cards, subtle shadows, high-fidelity product design shot style, dribbble-quality UI presentation on a soft background. Ensure interface text is legible.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T22:56:32Z",
+      "tags": null
+    },
+    "15a2051b": {
+      "id": "15a2051b",
+      "type": "image",
+      "src": "mockups/stage2_followup_questions.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a polished mobile app UI mockup for a gift recommendation app called \"Gift Agent\". Stage 2: missing information follow-up questions. Show a portrait mobile screen where the app asks dynamic clarification questions after initial voice input. Example question card: \"What's their style?\" with multiple-choice pills (Minimalist, Sporty, Luxury, Cozy, Techy). Secondary question: \"Any must-avoid categories?\" with selectable tags. Include a small microphone icon to answer by voice and a \"Continue\" button. Add progress indicator at top (Step 2 of 3). Use friendly conversational UI bubbles mixed with structured choices. Visual style: modern, warm, rounded components, subtle animation cues, high-end consumer app design, clean hierarchy, legible UI text.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T22:56:58Z",
+      "tags": null
+    },
+    "3f8cb883": {
+      "id": "3f8cb883",
+      "type": "image",
+      "src": "mockups/stage3_swipe_cards.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a polished mobile app UI mockup for a gift recommendation app called \"Gift Agent\". Stage 3: Tinder-style gift card swiping experience. Portrait mobile screen with one large product card center. Card includes product photo, product name, price, estimated delivery date, and short reason \"Matches her love of gardening\". Show gesture hints: swipe left = Not interested, swipe right = Save, swipe up = View product page. Include top-right liked list icon with a small badge count. Bottom has subtle action chips and compact controls. Visual style: premium ecommerce, playful but elegant, clean spacing, modern gradients, high fidelity mobile product design, legible text.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T22:57:24Z",
+      "tags": null
+    },
+    "99eaee41": {
+      "id": "99eaee41",
+      "type": "image",
+      "src": "mockups/stage4_feedback_after_left_swipe.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a polished mobile app UI mockup for a gift recommendation app called \"Gift Agent\". Stage 4: dislike feedback after user swipes left. Portrait mobile screen showing a feedback card immediately after rejection. Prompt text: \"What didn't work for this gift?\" with multiple selectable options: Too expensive, Too generic, Wrong style, Not practical, Already has similar item. Include optional voice reply button and quick \"Skip\" link. Keep context of previous product as a faint mini card preview behind the feedback panel. Visual style: modern and empathetic, soft colors, rounded UI, clean typography, high-fidelity app mockup with legible text.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T22:57:50Z",
+      "tags": null
+    },
+    "19542efe": {
+      "id": "19542efe",
+      "type": "image",
+      "src": "mockups/stage5_liked_compare.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a polished mobile app UI mockup for a gift recommendation app called \"Gift Agent\". Stage 5: liked list and compare view. Portrait mobile screen with header showing \"Shopping for: Mom \u2022 Mother's Day\". Show saved gifts in a compare-friendly layout (2-column cards) with image, name, price, delivery date, and small buttons \"View product\" and \"Compare\". Include top-right heart/bookmark icon highlighted as active. Add subtle visual cue of recent save animation trail near the icon. Visual style: premium ecommerce dashboard, elegant rounded cards, clear information architecture, legible text, modern mobile UI design.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T22:58:20Z",
+      "tags": null
+    },
+    "faccb1ef": {
+      "id": "faccb1ef",
+      "type": "image",
+      "src": "mockups/v2_stage1_chat_onboarding_minimal.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a minimalist iOS mobile UI mockup for a gift app called \"Gift Agent\". Stage 1: single chat-style information gathering screen (no separate form). Use ONLY one primary blue and one accent purple, plus neutral whites/grays and subtle shades of blue/purple. Keep it very clean and simple.\n\nScreen content:\n- Header: \"Gift Agent\"\n- Assistant chat bubble: \"Tell us who you're shopping for, for what occasion, and anything about them.\"\n- User voice transcript bubble example: \"Shopping for my mom for Mother's Day. She loves gardening and tea.\"\n- Input bar at bottom with placeholder \"Type or speak...\" and microphone icon.\n- Small helper chips above input: \"Mom\", \"Mother's Day\", \"Add budget\", \"Add interests\" (monochrome blue/purple style).\n- Primary CTA at bottom: \"Find gifts\"\n\nStyle: minimal, calm, spacious, modern, highly legible text, no rainbow colors, no orange/green accents, dribbble-quality product UI shot on soft neutral background.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T23:21:43Z",
+      "tags": null
+    },
+    "c25e7af6": {
+      "id": "c25e7af6",
+      "type": "image",
+      "src": "mockups/v2_stage2_chat_followup_minimal.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a minimalist iOS mobile UI mockup for \"Gift Agent\". Stage 2: missing-info follow-up in the SAME chat interface. Use only blue + purple palette with neutral shades.\n\nScreen content:\n- Chat context from previous message remains visible.\n- Assistant bubble: \"Great! A couple quick details:\"\n- Follow-up cards/chips that can be answered by tap, voice, or typing:\n  1) \"What is their gender?\" pills: Woman, Man, Non-binary, Prefer not to say\n  2) \"What's your budget?\" pills: Under $50, $50-$100, $100-$200, Flexible\n- Tiny row near input: microphone icon + \"Speak\", keyboard icon + \"Type\"\n- CTA button: \"Continue to gifts\"\n\nKeep layout simple and clean, high readability, soft shadows, rounded cards, no extra colors beyond blue/purple family.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T23:22:12Z",
+      "tags": null
+    },
+    "4095a6d5": {
+      "id": "4095a6d5",
+      "type": "image",
+      "src": "mockups/v2_stage3_swipe_minimal.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a minimalist iOS mobile UI mockup for \"Gift Agent\". Stage 3: swipe gift discovery screen. Use only blue + purple theme and neutral tones, very clean.\n\nScreen content:\n- Single large product card with product image, name, price, estimated delivery date, and short match reason.\n- Clear gesture hints:\n  - Swipe left: Not interested\n  - Swipe right: Save\n  - Swipe up: Save + open product page\n- Small top-right saved icon with badge count.\n- Subtle instruction text: \"Right and Up are both saved to your list.\"\n- Bottom lightweight action row (optional icons) in monochrome blue/purple.\n\nNo multicolor clutter. Keep elegant, minimal, and easy to scan.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T23:22:38Z",
+      "tags": null
+    },
+    "32bddf22": {
+      "id": "32bddf22",
+      "type": "image",
+      "src": "mockups/v2_stage4_saved_list_and_feedback_minimal.png",
+      "duration_s": null,
+      "resolution": null,
+      "provider": "nano-banana-pro",
+      "generation": {
+        "prompt": "Design a minimalist iOS mobile UI mockup for \"Gift Agent\". Stage 4: saved list + feedback sheet concept in one coherent style (blue/purple only).\n\nMain view:\n- Header: \"Saved gifts for Mom \u2022 Mother's Day\"\n- Grid/list of saved products (items saved from swipe right and swipe up) with image, name, price, delivery.\n- Buttons per item: \"View product\" and \"Compare\"\n- Prominent top button: \"Back to swiping\"\n\nOverlay element:\n- Optional compact feedback bottom sheet for last left swipe: \"Why not this gift?\" with pill choices: Too expensive, Too generic, Wrong style, Not useful.\n- Voice and type icons for additional feedback.\n\nKeep visual style minimal, calm, consistent with prior screens, no extra accent colors.",
+        "model": "nano-banana-pro",
+        "n": 1,
+        "google_search_grounding": false
+      },
+      "created_at": "2026-05-03T23:23:13Z",
+      "tags": null
+    }
+  }
+}
